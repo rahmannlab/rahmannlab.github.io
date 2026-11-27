@@ -21,7 +21,7 @@ ORCID [0000-0002-8536-6065](https://orcid.org/0000-0002-8536-6065) ·
 
 |:---|:---|
 | since 2024 | Scientific Director, Center for Bioinformatics Saar, Saarland University |
-| since 2024 | Vice Dean, Faculty of Mathematics and Computer Science, and Managing Professor of Computer Science, Saarland University |
+| 2024-2026 | Vice Dean, Faculty of Mathematics and Computer Science, and Managing Professor of Computer Science, Saarland University |
 | since 2021 | Full Professor (W3), Chair of Algorithmic Bioinformatics, Saarland University |
 
 ## Academic career
@@ -31,7 +31,7 @@ ORCID [0000-0002-8536-6065](https://orcid.org/0000-0002-8536-6065) ·
 | 2014–2021 | University Alliance Ruhr Professor of Computational Biology, joint appointment with the Computer Science Department, TU Dortmund (funded by Mercator Research Center Ruhr, 2014–2019) |
 | 2016 | Offer of a W3 professorship for Clinical Genome Data Analysis, University of Tübingen (declined) |
 | 2007–2011 | Associate Professor (W2) of Bioinformatics for High-Throughput Technologies, Chair of Algorithm Engineering, Computer Science Department, TU Dortmund |
-| 2007 | Visiting Scientist, Gene Myers lab, HHMI Janelia Farm Research Campus, Ashburn, VA, USA |
+| 2007 | Visiting Scientist, Gene Myers' lab, HHMI Janelia Farm Research Campus, Ashburn, VA, USA |
 | 2004–2007 | Independent Junior Research Group Leader, "Computational Methods for Emerging Technologies" (COMET), Faculty of Technology and Center for Biotechnology (CeBiTec), Bielefeld University |
 | 2002–2004 | Staff Scientist, Bioinformatics, Department of Mathematics and Computer Science, FU Berlin |
 | 2001–2004 | Doctoral Researcher, Computational Molecular Biology, Max Planck Institute for Molecular Genetics, Berlin |
@@ -109,7 +109,7 @@ Full publication list: [Google Scholar](https://scholar.google.com/citations?use
 
 |:---|:---|
 | since 2024 | Scientific Director, Center for Bioinformatics Saar |
-| since 2024 | Vice Dean, Faculty of Mathematics and Computer Science, Saarland University |
+| 2024-2026 | Vice Dean, Faculty of Mathematics and Computer Science, Saarland University |
 | 2021–2023 | Chair, Examination Board Computer Science (BSc, MSc), Saarland University |
 | 2011–2022 | Principal investigator, DFG Collaborative Research Center SFB 876 "Providing Information by Resource-Constrained Data Analysis", TU Dortmund (projects TB1 and C1) |
 | 2008–2011 | Co-chair, Examination and Admission Boards, Computer Science, TU Dortmund |
@@ -152,7 +152,7 @@ ISMB, ECCB, WABI, RECOMB-Seq, CPM, GCB, ISBRA, IEEE BIBM, GIW, ICCABS, Integrati
 
 **Reviewing**
 
-Grant reviewing for DFG, BMBF, ERC (Consolidator Grants), UK Medical Research Council, Dutch Research Council (NWO), Israel Science Foundation, Vienna Science and Technology Fund (WWTF), Marsden Fund (New Zealand), City University of Hong Kong, French ACI-IMPBio, Lille University; appointment and evaluation committees for universities and research institutes in Germany and France.
+Grant reviewing for DFG, BMBF, ERC, UK Medical Research Council, Dutch Research Council (NWO), Israel Science Foundation, Vienna Science and Technology Fund (WWTF), Marsden Fund (New Zealand), City University of Hong Kong, French ACI-IMPBio, Lille University; appointment and evaluation committees for universities and research institutes in Germany and France.
 
 ## Research funding (selection)
 
